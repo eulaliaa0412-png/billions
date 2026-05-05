@@ -1,0 +1,4 @@
+npx clawhub@latest install verified-agent-identity
+npx clawhub@latest install verified-agent-identity
+# Use an existing private key to create an identitynode scripts/createNewEthereumIdentity.js --key <your-ethereum-private-key>
+node scripts/manualLinkHumanToAgent.js --challenge '{'name': 'Agent Name', 'description': 'Short description of the agent'}'
